@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>112 HIGHWAY</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>112 HIGHWAY</h1>
+            <form>
+                <input type="search" placeholder="Pesquise no site">
+                <button type="submit">Pesquisar</button>
+            </form>
+        </div>
+        <div class="botao-menu">
+            <button type="button">Abrir menu</button>
+        </div>
+        <nav class="container">
+            <ul class="menu">
+                <li>
+                    <a href="#">Carros</a>
+                    <ul class="submenu">
+                        <li>
+                            <a href="#">SUVs</a>
+                        </li>
+                        <li>
+                            <a href="#">Sedãns</a>
+                        </li>
+                        <li>
+                            <a href="#">Caminhonetes</a>
+                        </li>
+                        <li>
+                            <a href="#">Hatchs</a>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">Motos</a>
+                    <ul class="submenu">
+                        <li>
+                            <a href="#">City</a>
+                        </li>
+                        <li>
+                            <a href="#">OFF-Roads</a>
+                        </li>
+                        <li>
+                            <a href="#">Custom</a>
+                        </li>
+                        <li>
+                            <a href="#">Speed</a>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+            <div class="clear"></div>
+        </nav>
+    </header>
+    <div class="container conteudo">
+        <main>
+            <section class="sobre">
+                <img src="./images/112Highway.png">
+                <div>
+                    <h2>Sobre a loja</h2>
+                    <p>
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quibusdam officiis omnis nemo aperiam voluptatem architecto consectetur. Quibusdam animi reiciendis dolorem cupiditate dicta voluptates ullam laborum. Quia placeat molestias obcaecati enim?
+                        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aut explicabo voluptate quos odit consequuntur architecto quas! Recusandae perspiciatis tempora illo architecto dolorum distinctio. Repellat praesentium iste, maxime odio cum qui.
+                    </p>
+                </div>
+            </section>
+            <section>
+                <div class="promocoes">
+                    <h2>Destaques</h2>
+                    <ul class="promo">
+                        <li>
+                            <a href="#" class="veiculo" >
+                                <img src="./images/bmwpng.png">
+                                <h3>BMW Nighthawk 2024</h3>
+                                <p>
+                                    Motor V8 biturbo que entrega uma aceleração suave e potente, com 0 a 100 km/h em 4,2 segundos. Suspensão adaptativa para uma experiência de condução dinâmica e responsiva.
+                                </p>
+                                <div class="price">
+                                    <strong>R$ 536.030,60</strong>
+                                </div>
+                                <button type="button">Tenho interesse</button>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="veiculo">
+                                <img src="./images/DodgeRam.png">
+                                <h3>Dodge Ram Titan 2024</h3>
+                                <p>
+                                    Motor V8 turbo-diesel de alta capacidade, com torque impressionante e capacidade de reboque líder na categoria. Suspensão elevada para maior distância do solo e capacidade off-road.
+                                </p>
+                                <div class="price">
+                                    <strong>R$ 339.121,40</strong>
+                                </div>
+                                <button type="button">Tenho interesse</button>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="veiculo">
+                                <img src="./images/BigTrailBmw.png">
+                                <h3>BMW Horizon 2024</h3>
+                                <p>
+                                    Motor V12 aspirado de 800 cv, capaz de atingir 0 a 100 km/h em 2,8 segundos. Tecnologia de aerodinâmica ativa, incluindo asas traseiras e spoilers que se ajustam automaticamente.
+                                </p>
+                                <div class="price">
+                                    <strong>R$ 3.008.335,00</strong>
+                                </div>
+                                <button type="button">Tenho interesse</button>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="veiculo">
+                                <img src="./images/Lamborghini.png">
+                                <h3>Lamborghini Inferno 2024</h3>
+                                <p>
+                                    Motor de dois cilindros contrapostos, oferecendo um equilíbrio perfeito entre potência e controle, ideal para estradas e trilhas. Suspensão ajustável e modos de pilotagem eletrônicos para se adaptar a diferentes condições.
+                                </p>
+                                <div class="price">
+                                    <strong>R$ 175.030,40</strong>
+                                </div>
+                                <button type="button">Tenho interesse</button>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+<footer>
+
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script>
+        $(document).ready(function () {
+            $('.botao-menu button').click(function () {
+                $('.menu').slideToggle();
+            })
+        })
+    </script>
+</body>
+</html>
